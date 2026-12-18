@@ -2,10 +2,10 @@ sprite mdiGrill <svg width="48" height="48"><g transform="scale(2)"><path d="M8.
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiGrillImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiGrill, $color, $scale)
   !endfunction
 
   !unquoted function $MdiGrill($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiGrill", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

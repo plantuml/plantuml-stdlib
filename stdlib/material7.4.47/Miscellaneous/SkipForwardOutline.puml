@@ -2,10 +2,10 @@ sprite mdiSkipForwardOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiSkipForwardOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiSkipForwardOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiSkipForwardOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiSkipForwardOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

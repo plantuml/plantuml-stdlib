@@ -2,10 +2,10 @@ sprite mdiMenuUp <svg width="48" height="48"><g transform="scale(2)"><path d="M7
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiMenuUpImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiMenuUp, $color, $scale)
   !endfunction
 
   !unquoted function $MdiMenuUp($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiMenuUp", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

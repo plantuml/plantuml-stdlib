@@ -2,10 +2,10 @@ sprite mdiShieldAccountVariant <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiShieldAccountVariantImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiShieldAccountVariant, $color, $scale)
   !endfunction
 
   !unquoted function $MdiShieldAccountVariant($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiShieldAccountVariant", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

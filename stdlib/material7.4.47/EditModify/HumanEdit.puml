@@ -2,10 +2,10 @@ sprite mdiHumanEdit <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiHumanEditImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiHumanEdit, $color, $scale)
   !endfunction
 
   !unquoted function $MdiHumanEdit($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiHumanEdit", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

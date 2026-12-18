@@ -3,11 +3,11 @@ sprite mdiTooltip <svg width="48" height="48"><g transform="scale(2)"><path d="M
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltip, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltip($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltip", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -15,11 +15,11 @@ sprite mdiTooltipAccount <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipAccountImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipAccount, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipAccount($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipAccount", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -27,11 +27,11 @@ sprite mdiTooltipCellphone <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipCellphoneImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipCellphone, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipCellphone($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipCellphone", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -39,11 +39,11 @@ sprite mdiTooltipCheck <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipCheckImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipCheck, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipCheck($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipCheck", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -51,11 +51,11 @@ sprite mdiTooltipCheckOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipCheckOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipCheckOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipCheckOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipCheckOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -63,11 +63,11 @@ sprite mdiTooltipEdit <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipEditImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipEdit, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipEdit($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipEdit", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -75,11 +75,11 @@ sprite mdiTooltipEditOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipEditOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipEditOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipEditOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipEditOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -87,11 +87,11 @@ sprite mdiTooltipImage <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipImageImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipImage, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipImage($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipImage", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -99,11 +99,11 @@ sprite mdiTooltipImageOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipImageOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipImageOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipImageOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipImageOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -111,11 +111,11 @@ sprite mdiTooltipMinus <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipMinusImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipMinus, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipMinus($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipMinus", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -123,11 +123,11 @@ sprite mdiTooltipMinusOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipMinusOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipMinusOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipMinusOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipMinusOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -135,11 +135,11 @@ sprite mdiTooltipOutline <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -147,11 +147,11 @@ sprite mdiTooltipPlus <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipPlusImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipPlus, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipPlus($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipPlus", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -159,11 +159,11 @@ sprite mdiTooltipPlusOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipPlusOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipPlusOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipPlusOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipPlusOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -171,11 +171,11 @@ sprite mdiTooltipQuestion <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipQuestionImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipQuestion, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipQuestion($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipQuestion", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -183,11 +183,11 @@ sprite mdiTooltipQuestionOutline <svg width="48" height="48"><g transform="scale
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipQuestionOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipQuestionOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipQuestionOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipQuestionOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -195,11 +195,11 @@ sprite mdiTooltipRemove <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipRemoveImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipRemove, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipRemove($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipRemove", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -207,11 +207,11 @@ sprite mdiTooltipRemoveOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipRemoveOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipRemoveOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipRemoveOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipRemoveOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -219,11 +219,11 @@ sprite mdiTooltipText <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipTextImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipText, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipText($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipText", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -231,11 +231,11 @@ sprite mdiTooltipTextOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTooltipTextOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTooltipTextOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTooltipTextOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTooltipTextOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 

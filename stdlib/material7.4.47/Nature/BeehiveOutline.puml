@@ -2,10 +2,10 @@ sprite mdiBeehiveOutline <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiBeehiveOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiBeehiveOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiBeehiveOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiBeehiveOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

@@ -2,10 +2,10 @@ sprite mdiSendCircleOutline <svg width="48" height="48"><g transform="scale(2)">
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiSendCircleOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiSendCircleOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiSendCircleOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiSendCircleOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

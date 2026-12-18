@@ -2,10 +2,10 @@ sprite mdiWifiArrowLeftRight <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiWifiArrowLeftRightImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiWifiArrowLeftRight, $color, $scale)
   !endfunction
 
   !unquoted function $MdiWifiArrowLeftRight($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiWifiArrowLeftRight", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

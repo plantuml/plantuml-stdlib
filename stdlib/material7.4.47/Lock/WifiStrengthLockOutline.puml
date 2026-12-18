@@ -2,10 +2,10 @@ sprite mdiWifiStrengthLockOutline <svg width="48" height="48"><g transform="scal
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiWifiStrengthLockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiWifiStrengthLockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiWifiStrengthLockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiWifiStrengthLockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

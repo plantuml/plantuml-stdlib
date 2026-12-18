@@ -2,10 +2,10 @@ sprite mdiCheckboxIntermediateVariant <svg width="48" height="48"><g transform="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxIntermediateVariantImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxIntermediateVariant, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxIntermediateVariant($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxIntermediateVariant", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

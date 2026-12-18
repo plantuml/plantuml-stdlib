@@ -2,10 +2,10 @@ sprite mdiNumeric1BoxMultipleOutline <svg width="48" height="48"><g transform="s
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiNumeric1BoxMultipleOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiNumeric1BoxMultipleOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiNumeric1BoxMultipleOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiNumeric1BoxMultipleOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

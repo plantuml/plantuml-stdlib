@@ -2,10 +2,10 @@ sprite mdiTune <svg width="48" height="48"><g transform="scale(2)"><path d="M3,1
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTuneImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTune, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTune($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTune", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

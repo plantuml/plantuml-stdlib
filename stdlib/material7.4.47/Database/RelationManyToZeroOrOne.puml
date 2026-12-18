@@ -2,10 +2,10 @@ sprite mdiRelationManyToZeroOrOne <svg width="48" height="48"><g transform="scal
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiRelationManyToZeroOrOneImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiRelationManyToZeroOrOne, $color, $scale)
   !endfunction
 
   !unquoted function $MdiRelationManyToZeroOrOne($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiRelationManyToZeroOrOne", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
