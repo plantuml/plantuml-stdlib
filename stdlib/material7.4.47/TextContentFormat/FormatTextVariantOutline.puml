@@ -2,10 +2,10 @@ sprite mdiFormatTextVariantOutline <svg width="48" height="48"><g transform="sca
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiFormatTextVariantOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiFormatTextVariantOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiFormatTextVariantOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiFormatTextVariantOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

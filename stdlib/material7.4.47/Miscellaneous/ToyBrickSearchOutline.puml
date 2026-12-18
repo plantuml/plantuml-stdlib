@@ -2,10 +2,10 @@ sprite mdiToyBrickSearchOutline <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiToyBrickSearchOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiToyBrickSearchOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiToyBrickSearchOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiToyBrickSearchOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

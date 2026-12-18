@@ -2,10 +2,10 @@ sprite mdiNewspaperVariantMultipleOutline <svg width="48" height="48"><g transfo
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiNewspaperVariantMultipleOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiNewspaperVariantMultipleOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiNewspaperVariantMultipleOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiNewspaperVariantMultipleOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

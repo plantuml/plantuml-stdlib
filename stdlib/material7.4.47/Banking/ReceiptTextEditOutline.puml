@@ -2,10 +2,10 @@ sprite mdiReceiptTextEditOutline <svg width="48" height="48"><g transform="scale
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiReceiptTextEditOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiReceiptTextEditOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiReceiptTextEditOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiReceiptTextEditOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

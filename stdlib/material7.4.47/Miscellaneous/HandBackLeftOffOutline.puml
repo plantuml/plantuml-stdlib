@@ -2,10 +2,10 @@ sprite mdiHandBackLeftOffOutline <svg width="48" height="48"><g transform="scale
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiHandBackLeftOffOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiHandBackLeftOffOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiHandBackLeftOffOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiHandBackLeftOffOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

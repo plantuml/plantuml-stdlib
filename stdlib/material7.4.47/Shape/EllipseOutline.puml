@@ -2,10 +2,10 @@ sprite mdiEllipseOutline <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiEllipseOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiEllipseOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiEllipseOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiEllipseOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

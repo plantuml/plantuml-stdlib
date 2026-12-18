@@ -2,10 +2,10 @@ sprite mdiNavigationVariantOutline <svg width="48" height="48"><g transform="sca
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiNavigationVariantOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiNavigationVariantOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiNavigationVariantOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiNavigationVariantOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

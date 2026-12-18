@@ -3,11 +3,11 @@ sprite mdiButtonCursor <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiButtonCursorImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiButtonCursor, $color, $scale)
   !endfunction
 
   !unquoted function $MdiButtonCursor($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiButtonCursor", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -15,11 +15,11 @@ sprite mdiButtonPointer <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiButtonPointerImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiButtonPointer, $color, $scale)
   !endfunction
 
   !unquoted function $MdiButtonPointer($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiButtonPointer", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -27,11 +27,11 @@ sprite mdiCard <svg width="48" height="48"><g transform="scale(2)"><path d="M20,
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCardImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCard, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCard($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCard", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -39,11 +39,11 @@ sprite mdiCardOutline <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCardOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCardOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCardOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCardOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -51,11 +51,11 @@ sprite mdiCheck <svg width="48" height="48"><g transform="scale(2)"><path d="M21
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheck, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheck($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheck", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -63,11 +63,11 @@ sprite mdiCheckCircle <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckCircleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckCircle, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckCircle($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckCircle", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -75,11 +75,11 @@ sprite mdiCheckCircleOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckCircleOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckCircleOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckCircleOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckCircleOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -87,11 +87,11 @@ sprite mdiCheckboxBlank <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxBlankImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxBlank, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxBlank($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxBlank", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -99,11 +99,11 @@ sprite mdiCheckboxBlankBadge <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxBlankBadgeImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxBlankBadge, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxBlankBadge($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxBlankBadge", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -111,11 +111,11 @@ sprite mdiCheckboxBlankBadgeOutline <svg width="48" height="48"><g transform="sc
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxBlankBadgeOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxBlankBadgeOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxBlankBadgeOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxBlankBadgeOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -123,11 +123,11 @@ sprite mdiCheckboxBlankCircle <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxBlankCircleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxBlankCircle, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxBlankCircle($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxBlankCircle", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -135,11 +135,11 @@ sprite mdiCheckboxBlankCircleOutline <svg width="48" height="48"><g transform="s
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxBlankCircleOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxBlankCircleOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxBlankCircleOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxBlankCircleOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -147,11 +147,11 @@ sprite mdiCheckboxBlankOff <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxBlankOffImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxBlankOff, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxBlankOff($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxBlankOff", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -159,11 +159,11 @@ sprite mdiCheckboxBlankOffOutline <svg width="48" height="48"><g transform="scal
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxBlankOffOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxBlankOffOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxBlankOffOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxBlankOffOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -171,11 +171,11 @@ sprite mdiCheckboxBlankOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxBlankOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxBlankOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxBlankOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxBlankOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -183,11 +183,11 @@ sprite mdiCheckboxIntermediate <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxIntermediateImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxIntermediate, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxIntermediate($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxIntermediate", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -195,11 +195,11 @@ sprite mdiCheckboxIntermediateVariant <svg width="48" height="48"><g transform="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxIntermediateVariantImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxIntermediateVariant, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxIntermediateVariant($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxIntermediateVariant", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -207,11 +207,11 @@ sprite mdiCheckboxMarked <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMarkedImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMarked, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMarked($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMarked", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -219,11 +219,11 @@ sprite mdiCheckboxMarkedCircle <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMarkedCircleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMarkedCircle, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMarkedCircle($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMarkedCircle", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -231,11 +231,11 @@ sprite mdiCheckboxMarkedCircleAutoOutline <svg width="48" height="48"><g transfo
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMarkedCircleAutoOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMarkedCircleAutoOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMarkedCircleAutoOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMarkedCircleAutoOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -243,11 +243,11 @@ sprite mdiCheckboxMarkedCircleMinusOutline <svg width="48" height="48"><g transf
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMarkedCircleMinusOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMarkedCircleMinusOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMarkedCircleMinusOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMarkedCircleMinusOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -255,11 +255,11 @@ sprite mdiCheckboxMarkedCircleOutline <svg width="48" height="48"><g transform="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMarkedCircleOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMarkedCircleOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMarkedCircleOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMarkedCircleOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -267,11 +267,11 @@ sprite mdiCheckboxMarkedCirclePlusOutline <svg width="48" height="48"><g transfo
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMarkedCirclePlusOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMarkedCirclePlusOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMarkedCirclePlusOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMarkedCirclePlusOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -279,11 +279,11 @@ sprite mdiCheckboxMarkedOutline <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMarkedOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMarkedOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMarkedOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMarkedOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -291,11 +291,11 @@ sprite mdiCheckboxMultipleBlank <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMultipleBlankImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMultipleBlank, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMultipleBlank($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMultipleBlank", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -303,11 +303,11 @@ sprite mdiCheckboxMultipleBlankCircle <svg width="48" height="48"><g transform="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMultipleBlankCircleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMultipleBlankCircle, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMultipleBlankCircle($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMultipleBlankCircle", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -315,11 +315,11 @@ sprite mdiCheckboxMultipleBlankCircleOutline <svg width="48" height="48"><g tran
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMultipleBlankCircleOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMultipleBlankCircleOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMultipleBlankCircleOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMultipleBlankCircleOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -327,11 +327,11 @@ sprite mdiCheckboxMultipleBlankOutline <svg width="48" height="48"><g transform=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMultipleBlankOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMultipleBlankOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMultipleBlankOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMultipleBlankOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -339,11 +339,11 @@ sprite mdiCheckboxMultipleMarked <svg width="48" height="48"><g transform="scale
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMultipleMarkedImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMultipleMarked, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMultipleMarked($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMultipleMarked", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -351,11 +351,11 @@ sprite mdiCheckboxMultipleMarkedCircle <svg width="48" height="48"><g transform=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMultipleMarkedCircleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMultipleMarkedCircle, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMultipleMarkedCircle($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMultipleMarkedCircle", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -363,11 +363,11 @@ sprite mdiCheckboxMultipleMarkedCircleOutline <svg width="48" height="48"><g tra
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMultipleMarkedCircleOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMultipleMarkedCircleOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMultipleMarkedCircleOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMultipleMarkedCircleOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -375,11 +375,11 @@ sprite mdiCheckboxMultipleMarkedOutline <svg width="48" height="48"><g transform
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMultipleMarkedOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMultipleMarkedOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMultipleMarkedOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMultipleMarkedOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -387,11 +387,11 @@ sprite mdiCheckboxMultipleOutline <svg width="48" height="48"><g transform="scal
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxMultipleOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxMultipleOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxMultipleOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxMultipleOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -399,11 +399,11 @@ sprite mdiCheckboxOutline <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCheckboxOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCheckboxOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCheckboxOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCheckboxOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -411,11 +411,11 @@ sprite mdiChevronDownBox <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiChevronDownBoxImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiChevronDownBox, $color, $scale)
   !endfunction
 
   !unquoted function $MdiChevronDownBox($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiChevronDownBox", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -423,11 +423,11 @@ sprite mdiChevronDownBoxOutline <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiChevronDownBoxOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiChevronDownBoxOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiChevronDownBoxOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiChevronDownBoxOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -435,11 +435,11 @@ sprite mdiClose <svg width="48" height="48"><g transform="scale(2)"><path d="M19
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCloseImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClose, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClose($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClose", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -447,11 +447,11 @@ sprite mdiCloseBox <svg width="48" height="48"><g transform="scale(2)"><path d="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCloseBoxImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCloseBox, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCloseBox($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCloseBox", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -459,11 +459,11 @@ sprite mdiCloseBoxMultiple <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCloseBoxMultipleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCloseBoxMultiple, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCloseBoxMultiple($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCloseBoxMultiple", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -471,11 +471,11 @@ sprite mdiCloseBoxMultipleOutline <svg width="48" height="48"><g transform="scal
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCloseBoxMultipleOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCloseBoxMultipleOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCloseBoxMultipleOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCloseBoxMultipleOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -483,11 +483,11 @@ sprite mdiCloseBoxOutline <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCloseBoxOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCloseBoxOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCloseBoxOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCloseBoxOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -495,11 +495,11 @@ sprite mdiCloseCircle <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCloseCircleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCloseCircle, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCloseCircle($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCloseCircle", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -507,11 +507,11 @@ sprite mdiCloseCircleMultiple <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCloseCircleMultipleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCloseCircleMultiple, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCloseCircleMultiple($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCloseCircleMultiple", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -519,11 +519,11 @@ sprite mdiCloseCircleMultipleOutline <svg width="48" height="48"><g transform="s
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCloseCircleMultipleOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCloseCircleMultipleOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCloseCircleMultipleOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCloseCircleMultipleOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -531,11 +531,11 @@ sprite mdiCloseCircleOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCloseCircleOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCloseCircleOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCloseCircleOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCloseCircleOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -543,11 +543,11 @@ sprite mdiDraw <svg width="48" height="48"><g transform="scale(2)"><path d="M9.7
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiDrawImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiDraw, $color, $scale)
   !endfunction
 
   !unquoted function $MdiDraw($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiDraw", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -555,11 +555,11 @@ sprite mdiDrawPen <svg width="48" height="48"><g transform="scale(2)"><path d="M
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiDrawPenImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiDrawPen, $color, $scale)
   !endfunction
 
   !unquoted function $MdiDrawPen($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiDrawPen", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -567,11 +567,11 @@ sprite mdiFormDropdown <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiFormDropdownImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiFormDropdown, $color, $scale)
   !endfunction
 
   !unquoted function $MdiFormDropdown($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiFormDropdown", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -579,11 +579,11 @@ sprite mdiFormSelect <svg width="48" height="48"><g transform="scale(2)"><path d
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiFormSelectImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiFormSelect, $color, $scale)
   !endfunction
 
   !unquoted function $MdiFormSelect($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiFormSelect", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -591,11 +591,11 @@ sprite mdiFormTextarea <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiFormTextareaImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiFormTextarea, $color, $scale)
   !endfunction
 
   !unquoted function $MdiFormTextarea($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiFormTextarea", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -603,11 +603,11 @@ sprite mdiFormTextbox <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiFormTextboxImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiFormTextbox, $color, $scale)
   !endfunction
 
   !unquoted function $MdiFormTextbox($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiFormTextbox", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -615,11 +615,11 @@ sprite mdiFormTextboxLock <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiFormTextboxLockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiFormTextboxLock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiFormTextboxLock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiFormTextboxLock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -627,11 +627,11 @@ sprite mdiFormTextboxPassword <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiFormTextboxPasswordImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiFormTextboxPassword, $color, $scale)
   !endfunction
 
   !unquoted function $MdiFormTextboxPassword($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiFormTextboxPassword", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -639,11 +639,11 @@ sprite mdiGestureTapButton <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiGestureTapButtonImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiGestureTapButton, $color, $scale)
   !endfunction
 
   !unquoted function $MdiGestureTapButton($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiGestureTapButton", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -651,11 +651,11 @@ sprite mdiMinusBox <svg width="48" height="48"><g transform="scale(2)"><path d="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiMinusBoxImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiMinusBox, $color, $scale)
   !endfunction
 
   !unquoted function $MdiMinusBox($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiMinusBox", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -663,11 +663,11 @@ sprite mdiMinusBoxMultiple <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiMinusBoxMultipleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiMinusBoxMultiple, $color, $scale)
   !endfunction
 
   !unquoted function $MdiMinusBoxMultiple($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiMinusBoxMultiple", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -675,11 +675,11 @@ sprite mdiMinusBoxMultipleOutline <svg width="48" height="48"><g transform="scal
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiMinusBoxMultipleOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiMinusBoxMultipleOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiMinusBoxMultipleOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiMinusBoxMultipleOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -687,11 +687,11 @@ sprite mdiMinusBoxOutline <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiMinusBoxOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiMinusBoxOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiMinusBoxOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiMinusBoxOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -699,11 +699,11 @@ sprite mdiMinusCircle <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiMinusCircleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiMinusCircle, $color, $scale)
   !endfunction
 
   !unquoted function $MdiMinusCircle($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiMinusCircle", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -711,11 +711,11 @@ sprite mdiMinusCircleMultiple <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiMinusCircleMultipleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiMinusCircleMultiple, $color, $scale)
   !endfunction
 
   !unquoted function $MdiMinusCircleMultiple($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiMinusCircleMultiple", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -723,11 +723,11 @@ sprite mdiMinusCircleMultipleOutline <svg width="48" height="48"><g transform="s
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiMinusCircleMultipleOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiMinusCircleMultipleOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiMinusCircleMultipleOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiMinusCircleMultipleOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -735,11 +735,11 @@ sprite mdiMinusCircleOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiMinusCircleOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiMinusCircleOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiMinusCircleOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiMinusCircleOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -747,11 +747,11 @@ sprite mdiRadioboxBlank <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiRadioboxBlankImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiRadioboxBlank, $color, $scale)
   !endfunction
 
   !unquoted function $MdiRadioboxBlank($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiRadioboxBlank", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -759,11 +759,11 @@ sprite mdiRadioboxIndeterminateVariant <svg width="48" height="48"><g transform=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiRadioboxIndeterminateVariantImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiRadioboxIndeterminateVariant, $color, $scale)
   !endfunction
 
   !unquoted function $MdiRadioboxIndeterminateVariant($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiRadioboxIndeterminateVariant", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -771,11 +771,11 @@ sprite mdiRadioboxMarked <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiRadioboxMarkedImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiRadioboxMarked, $color, $scale)
   !endfunction
 
   !unquoted function $MdiRadioboxMarked($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiRadioboxMarked", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -783,11 +783,11 @@ sprite mdiSignature <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiSignatureImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiSignature, $color, $scale)
   !endfunction
 
   !unquoted function $MdiSignature($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiSignature", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -795,11 +795,11 @@ sprite mdiSignatureFreehand <svg width="48" height="48"><g transform="scale(2)">
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiSignatureFreehandImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiSignatureFreehand, $color, $scale)
   !endfunction
 
   !unquoted function $MdiSignatureFreehand($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiSignatureFreehand", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -807,11 +807,11 @@ sprite mdiSignatureImage <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiSignatureImageImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiSignatureImage, $color, $scale)
   !endfunction
 
   !unquoted function $MdiSignatureImage($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiSignatureImage", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -819,11 +819,11 @@ sprite mdiSignatureText <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiSignatureTextImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiSignatureText, $color, $scale)
   !endfunction
 
   !unquoted function $MdiSignatureText($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiSignatureText", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 

@@ -3,11 +3,11 @@ sprite mdiAccountClock <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiAccountClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiAccountClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiAccountClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiAccountClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -15,11 +15,11 @@ sprite mdiAccountClockOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiAccountClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiAccountClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiAccountClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiAccountClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -27,11 +27,11 @@ sprite mdiAirplaneClock <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiAirplaneClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiAirplaneClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiAirplaneClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiAirplaneClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -39,11 +39,11 @@ sprite mdiAlarm <svg width="48" height="48"><g transform="scale(2)"><path d="M12
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiAlarmImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiAlarm, $color, $scale)
   !endfunction
 
   !unquoted function $MdiAlarm($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiAlarm", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -51,11 +51,11 @@ sprite mdiAlarmCheck <svg width="48" height="48"><g transform="scale(2)"><path d
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiAlarmCheckImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiAlarmCheck, $color, $scale)
   !endfunction
 
   !unquoted function $MdiAlarmCheck($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiAlarmCheck", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -63,11 +63,11 @@ sprite mdiAlarmMultiple <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiAlarmMultipleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiAlarmMultiple, $color, $scale)
   !endfunction
 
   !unquoted function $MdiAlarmMultiple($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiAlarmMultiple", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -75,11 +75,11 @@ sprite mdiAlarmOff <svg width="48" height="48"><g transform="scale(2)"><path d="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiAlarmOffImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiAlarmOff, $color, $scale)
   !endfunction
 
   !unquoted function $MdiAlarmOff($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiAlarmOff", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -87,11 +87,11 @@ sprite mdiAlarmPlus <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiAlarmPlusImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiAlarmPlus, $color, $scale)
   !endfunction
 
   !unquoted function $MdiAlarmPlus($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiAlarmPlus", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -99,11 +99,11 @@ sprite mdiAlarmSnooze <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiAlarmSnoozeImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiAlarmSnooze, $color, $scale)
   !endfunction
 
   !unquoted function $MdiAlarmSnooze($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiAlarmSnooze", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -111,11 +111,11 @@ sprite mdiArchiveClock <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiArchiveClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiArchiveClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiArchiveClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiArchiveClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -123,11 +123,11 @@ sprite mdiArchiveClockOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiArchiveClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiArchiveClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiArchiveClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiArchiveClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -135,11 +135,11 @@ sprite mdiAvTimer <svg width="48" height="48"><g transform="scale(2)"><path d="M
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiAvTimerImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiAvTimer, $color, $scale)
   !endfunction
 
   !unquoted function $MdiAvTimer($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiAvTimer", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -147,11 +147,11 @@ sprite mdiBatteryClock <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiBatteryClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiBatteryClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiBatteryClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiBatteryClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -159,11 +159,11 @@ sprite mdiBatteryClockOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiBatteryClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiBatteryClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiBatteryClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiBatteryClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -171,11 +171,11 @@ sprite mdiBedClock <svg width="48" height="48"><g transform="scale(2)"><path d="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiBedClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiBedClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiBedClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiBedClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -183,11 +183,11 @@ sprite mdiBookClock <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiBookClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiBookClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiBookClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiBookClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -195,11 +195,11 @@ sprite mdiBookClockOutline <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiBookClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiBookClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiBookClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiBookClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -207,11 +207,11 @@ sprite mdiBriefcaseClock <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiBriefcaseClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiBriefcaseClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiBriefcaseClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiBriefcaseClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -219,11 +219,11 @@ sprite mdiBriefcaseClockOutline <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiBriefcaseClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiBriefcaseClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiBriefcaseClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiBriefcaseClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -231,11 +231,11 @@ sprite mdiBusClock <svg width="48" height="48"><g transform="scale(2)"><path d="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiBusClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiBusClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiBusClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiBusClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -243,11 +243,11 @@ sprite mdiCalendar <svg width="48" height="48"><g transform="scale(2)"><path d="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendar, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendar($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendar", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -255,11 +255,11 @@ sprite mdiCalendarAccount <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarAccountImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarAccount, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarAccount($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarAccount", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -267,11 +267,11 @@ sprite mdiCalendarAccountOutline <svg width="48" height="48"><g transform="scale
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarAccountOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarAccountOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarAccountOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarAccountOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -279,11 +279,11 @@ sprite mdiCalendarAlert <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarAlertImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarAlert, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarAlert($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarAlert", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -291,11 +291,11 @@ sprite mdiCalendarAlertOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarAlertOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarAlertOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarAlertOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarAlertOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -303,11 +303,11 @@ sprite mdiCalendarArrowLeft <svg width="48" height="48"><g transform="scale(2)">
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarArrowLeftImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarArrowLeft, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarArrowLeft($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarArrowLeft", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -315,11 +315,11 @@ sprite mdiCalendarArrowRight <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarArrowRightImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarArrowRight, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarArrowRight($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarArrowRight", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -327,11 +327,11 @@ sprite mdiCalendarBadge <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarBadgeImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarBadge, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarBadge($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarBadge", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -339,11 +339,11 @@ sprite mdiCalendarBadgeOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarBadgeOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarBadgeOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarBadgeOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarBadgeOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -351,11 +351,11 @@ sprite mdiCalendarBlank <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarBlankImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarBlank, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarBlank($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarBlank", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -363,11 +363,11 @@ sprite mdiCalendarBlankMultiple <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarBlankMultipleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarBlankMultiple, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarBlankMultiple($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarBlankMultiple", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -375,11 +375,11 @@ sprite mdiCalendarBlankOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarBlankOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarBlankOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarBlankOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarBlankOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -387,11 +387,11 @@ sprite mdiCalendarCheck <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarCheckImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarCheck, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarCheck($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarCheck", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -399,11 +399,11 @@ sprite mdiCalendarCheckOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarCheckOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarCheckOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarCheckOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarCheckOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -411,11 +411,11 @@ sprite mdiCalendarClock <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -423,11 +423,11 @@ sprite mdiCalendarClockOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -435,11 +435,11 @@ sprite mdiCalendarCollapseHorizontal <svg width="48" height="48"><g transform="s
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarCollapseHorizontalImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarCollapseHorizontal, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarCollapseHorizontal($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarCollapseHorizontal", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -447,11 +447,11 @@ sprite mdiCalendarCollapseHorizontalOutline <svg width="48" height="48"><g trans
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarCollapseHorizontalOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarCollapseHorizontalOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarCollapseHorizontalOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarCollapseHorizontalOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -459,11 +459,11 @@ sprite mdiCalendarCursor <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarCursorImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarCursor, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarCursor($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarCursor", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -471,11 +471,11 @@ sprite mdiCalendarCursorOutline <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarCursorOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarCursorOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarCursorOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarCursorOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -483,11 +483,11 @@ sprite mdiCalendarEdit <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarEditImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarEdit, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarEdit($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarEdit", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -495,11 +495,11 @@ sprite mdiCalendarEditOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarEditOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarEditOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarEditOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarEditOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -507,11 +507,11 @@ sprite mdiCalendarEnd <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarEndImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarEnd, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarEnd($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarEnd", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -519,11 +519,11 @@ sprite mdiCalendarEndOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarEndOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarEndOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarEndOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarEndOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -531,11 +531,11 @@ sprite mdiCalendarExpandHorizontal <svg width="48" height="48"><g transform="sca
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarExpandHorizontalImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarExpandHorizontal, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarExpandHorizontal($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarExpandHorizontal", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -543,11 +543,11 @@ sprite mdiCalendarExpandHorizontalOutline <svg width="48" height="48"><g transfo
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarExpandHorizontalOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarExpandHorizontalOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarExpandHorizontalOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarExpandHorizontalOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -555,11 +555,11 @@ sprite mdiCalendarExport <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarExportImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarExport, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarExport($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarExport", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -567,11 +567,11 @@ sprite mdiCalendarExportOutline <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarExportOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarExportOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarExportOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarExportOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -579,11 +579,11 @@ sprite mdiCalendarFilter <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarFilterImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarFilter, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarFilter($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarFilter", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -591,11 +591,11 @@ sprite mdiCalendarFilterOutline <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarFilterOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarFilterOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarFilterOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarFilterOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -603,11 +603,11 @@ sprite mdiCalendarHeart <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarHeartImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarHeart, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarHeart($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarHeart", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -615,11 +615,11 @@ sprite mdiCalendarHeartOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarHeartOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarHeartOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarHeartOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarHeartOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -627,11 +627,11 @@ sprite mdiCalendarImport <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarImportImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarImport, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarImport($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarImport", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -639,11 +639,11 @@ sprite mdiCalendarImportOutline <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarImportOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarImportOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarImportOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarImportOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -651,11 +651,11 @@ sprite mdiCalendarLock <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarLockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarLock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarLock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarLock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -663,11 +663,11 @@ sprite mdiCalendarLockOpen <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarLockOpenImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarLockOpen, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarLockOpen($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarLockOpen", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -675,11 +675,11 @@ sprite mdiCalendarLockOpenOutline <svg width="48" height="48"><g transform="scal
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarLockOpenOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarLockOpenOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarLockOpenOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarLockOpenOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -687,11 +687,11 @@ sprite mdiCalendarLockOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarLockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarLockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarLockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarLockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -699,11 +699,11 @@ sprite mdiCalendarMinus <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarMinusImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarMinus, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarMinus($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarMinus", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -711,11 +711,11 @@ sprite mdiCalendarMinusOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarMinusOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarMinusOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarMinusOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarMinusOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -723,11 +723,11 @@ sprite mdiCalendarMonth <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarMonthImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarMonth, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarMonth($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarMonth", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -735,11 +735,11 @@ sprite mdiCalendarMonthOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarMonthOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarMonthOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarMonthOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarMonthOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -747,11 +747,11 @@ sprite mdiCalendarMultiple <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarMultipleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarMultiple, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarMultiple($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarMultiple", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -759,11 +759,11 @@ sprite mdiCalendarMultipleCheck <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarMultipleCheckImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarMultipleCheck, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarMultipleCheck($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarMultipleCheck", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -771,11 +771,11 @@ sprite mdiCalendarMultiselect <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarMultiselectImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarMultiselect, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarMultiselect($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarMultiselect", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -783,11 +783,11 @@ sprite mdiCalendarMultiselectOutline <svg width="48" height="48"><g transform="s
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarMultiselectOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarMultiselectOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarMultiselectOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarMultiselectOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -795,11 +795,11 @@ sprite mdiCalendarOutline <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -807,11 +807,11 @@ sprite mdiCalendarPlus <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarPlusImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarPlus, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarPlus($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarPlus", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -819,11 +819,11 @@ sprite mdiCalendarPlusOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarPlusOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarPlusOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarPlusOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarPlusOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -831,11 +831,11 @@ sprite mdiCalendarQuestion <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarQuestionImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarQuestion, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarQuestion($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarQuestion", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -843,11 +843,11 @@ sprite mdiCalendarQuestionOutline <svg width="48" height="48"><g transform="scal
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarQuestionOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarQuestionOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarQuestionOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarQuestionOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -855,11 +855,11 @@ sprite mdiCalendarRange <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarRangeImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarRange, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarRange($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarRange", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -867,11 +867,11 @@ sprite mdiCalendarRangeOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarRangeOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarRangeOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarRangeOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarRangeOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -879,11 +879,11 @@ sprite mdiCalendarRefresh <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarRefreshImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarRefresh, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarRefresh($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarRefresh", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -891,11 +891,11 @@ sprite mdiCalendarRefreshOutline <svg width="48" height="48"><g transform="scale
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarRefreshOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarRefreshOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarRefreshOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarRefreshOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -903,11 +903,11 @@ sprite mdiCalendarRemove <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarRemoveImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarRemove, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarRemove($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarRemove", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -915,11 +915,11 @@ sprite mdiCalendarRemoveOutline <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarRemoveOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarRemoveOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarRemoveOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarRemoveOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -927,11 +927,11 @@ sprite mdiCalendarSearch <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarSearchImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarSearch, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarSearch($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarSearch", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -939,11 +939,11 @@ sprite mdiCalendarSearchOutline <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarSearchOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarSearchOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarSearchOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarSearchOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -951,11 +951,11 @@ sprite mdiCalendarStar <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarStarImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarStar, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarStar($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarStar", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -963,11 +963,11 @@ sprite mdiCalendarStarFourPoints <svg width="48" height="48"><g transform="scale
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarStarFourPointsImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarStarFourPoints, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarStarFourPoints($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarStarFourPoints", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -975,11 +975,11 @@ sprite mdiCalendarStarOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarStarOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarStarOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarStarOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarStarOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -987,11 +987,11 @@ sprite mdiCalendarStart <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarStartImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarStart, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarStart($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarStart", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -999,11 +999,11 @@ sprite mdiCalendarStartOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarStartOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarStartOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarStartOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarStartOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1011,11 +1011,11 @@ sprite mdiCalendarSync <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarSyncImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarSync, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarSync($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarSync", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1023,11 +1023,11 @@ sprite mdiCalendarSyncOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarSyncOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarSyncOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarSyncOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarSyncOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1035,11 +1035,11 @@ sprite mdiCalendarText <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarTextImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarText, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarText($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarText", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1047,11 +1047,11 @@ sprite mdiCalendarTextOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarTextOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarTextOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarTextOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarTextOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1059,11 +1059,11 @@ sprite mdiCalendarToday <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarTodayImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarToday, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarToday($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarToday", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1071,11 +1071,11 @@ sprite mdiCalendarTodayOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarTodayOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarTodayOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarTodayOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarTodayOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1083,11 +1083,11 @@ sprite mdiCalendarWeek <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarWeekImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarWeek, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarWeek($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarWeek", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1095,11 +1095,11 @@ sprite mdiCalendarWeekBegin <svg width="48" height="48"><g transform="scale(2)">
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarWeekBeginImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarWeekBegin, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarWeekBegin($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarWeekBegin", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1107,11 +1107,11 @@ sprite mdiCalendarWeekBeginOutline <svg width="48" height="48"><g transform="sca
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarWeekBeginOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarWeekBeginOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarWeekBeginOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarWeekBeginOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1119,11 +1119,11 @@ sprite mdiCalendarWeekOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarWeekOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarWeekOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarWeekOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarWeekOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1131,11 +1131,11 @@ sprite mdiCalendarWeekend <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarWeekendImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarWeekend, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarWeekend($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarWeekend", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1143,11 +1143,11 @@ sprite mdiCalendarWeekendOutline <svg width="48" height="48"><g transform="scale
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCalendarWeekendOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCalendarWeekendOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCalendarWeekendOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCalendarWeekendOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1155,11 +1155,11 @@ sprite mdiCameraTimer <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCameraTimerImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCameraTimer, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCameraTimer($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCameraTimer", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1167,11 +1167,11 @@ sprite mdiCarClock <svg width="48" height="48"><g transform="scale(2)"><path d="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCarClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCarClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCarClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCarClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1179,11 +1179,11 @@ sprite mdiCashClock <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCashClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCashClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCashClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCashClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1191,11 +1191,11 @@ sprite mdiClipboardClock <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClipboardClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClipboardClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClipboardClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClipboardClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1203,11 +1203,11 @@ sprite mdiClipboardClockOutline <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClipboardClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClipboardClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClipboardClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClipboardClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1215,11 +1215,11 @@ sprite mdiClipboardTextClock <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClipboardTextClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClipboardTextClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClipboardTextClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClipboardTextClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1227,11 +1227,11 @@ sprite mdiClipboardTextClockOutline <svg width="48" height="48"><g transform="sc
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClipboardTextClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClipboardTextClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClipboardTextClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClipboardTextClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1239,11 +1239,11 @@ sprite mdiClock <svg width="48" height="48"><g transform="scale(2)"><path d="M12
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1251,11 +1251,11 @@ sprite mdiClockAlert <svg width="48" height="48"><g transform="scale(2)"><path d
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockAlertImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockAlert, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockAlert($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockAlert", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1263,11 +1263,11 @@ sprite mdiClockAlertOutline <svg width="48" height="48"><g transform="scale(2)">
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockAlertOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockAlertOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockAlertOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockAlertOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1275,11 +1275,11 @@ sprite mdiClockCheck <svg width="48" height="48"><g transform="scale(2)"><path d
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockCheckImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockCheck, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockCheck($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockCheck", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1287,11 +1287,11 @@ sprite mdiClockCheckOutline <svg width="48" height="48"><g transform="scale(2)">
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockCheckOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockCheckOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockCheckOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockCheckOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1299,11 +1299,11 @@ sprite mdiClockDigital <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockDigitalImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockDigital, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockDigital($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockDigital", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1311,11 +1311,11 @@ sprite mdiClockEdit <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockEditImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockEdit, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockEdit($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockEdit", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1323,11 +1323,11 @@ sprite mdiClockEditOutline <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockEditOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockEditOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockEditOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockEditOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1335,11 +1335,11 @@ sprite mdiClockEnd <svg width="48" height="48"><g transform="scale(2)"><path d="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockEndImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockEnd, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockEnd($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockEnd", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1347,11 +1347,11 @@ sprite mdiClockFast <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockFastImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockFast, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockFast($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockFast", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1359,11 +1359,11 @@ sprite mdiClockIn <svg width="48" height="48"><g transform="scale(2)"><path d="M
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockInImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockIn, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockIn($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockIn", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1371,11 +1371,11 @@ sprite mdiClockMinus <svg width="48" height="48"><g transform="scale(2)"><path d
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockMinusImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockMinus, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockMinus($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockMinus", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1383,11 +1383,11 @@ sprite mdiClockMinusOutline <svg width="48" height="48"><g transform="scale(2)">
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockMinusOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockMinusOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockMinusOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockMinusOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1395,11 +1395,11 @@ sprite mdiClockOut <svg width="48" height="48"><g transform="scale(2)"><path d="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockOutImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockOut, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockOut($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockOut", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1407,11 +1407,11 @@ sprite mdiClockOutline <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1419,11 +1419,11 @@ sprite mdiClockPlus <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockPlusImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockPlus, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockPlus($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockPlus", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1431,11 +1431,11 @@ sprite mdiClockPlusOutline <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockPlusOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockPlusOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockPlusOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockPlusOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1443,11 +1443,11 @@ sprite mdiClockRemove <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockRemoveImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockRemove, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockRemove($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockRemove", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1455,11 +1455,11 @@ sprite mdiClockRemoveOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockRemoveOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockRemoveOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockRemoveOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockRemoveOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1467,11 +1467,11 @@ sprite mdiClockStarFourPoints <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockStarFourPointsImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockStarFourPoints, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockStarFourPoints($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockStarFourPoints", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1479,11 +1479,11 @@ sprite mdiClockStarFourPointsOutline <svg width="48" height="48"><g transform="s
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockStarFourPointsOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockStarFourPointsOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockStarFourPointsOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockStarFourPointsOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1491,11 +1491,11 @@ sprite mdiClockStart <svg width="48" height="48"><g transform="scale(2)"><path d
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockStartImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockStart, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockStart($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockStart", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1503,11 +1503,11 @@ sprite mdiClockTimeEight <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeEightImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeEight, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeEight($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeEight", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1515,11 +1515,11 @@ sprite mdiClockTimeEightOutline <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeEightOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeEightOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeEightOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeEightOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1527,11 +1527,11 @@ sprite mdiClockTimeEleven <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeElevenImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeEleven, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeEleven($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeEleven", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1539,11 +1539,11 @@ sprite mdiClockTimeElevenOutline <svg width="48" height="48"><g transform="scale
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeElevenOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeElevenOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeElevenOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeElevenOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1551,11 +1551,11 @@ sprite mdiClockTimeFive <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeFiveImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeFive, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeFive($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeFive", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1563,11 +1563,11 @@ sprite mdiClockTimeFiveOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeFiveOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeFiveOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeFiveOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeFiveOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1575,11 +1575,11 @@ sprite mdiClockTimeFour <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeFourImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeFour, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeFour($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeFour", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1587,11 +1587,11 @@ sprite mdiClockTimeFourOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeFourOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeFourOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeFourOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeFourOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1599,11 +1599,11 @@ sprite mdiClockTimeNine <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeNineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeNine, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeNine($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeNine", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1611,11 +1611,11 @@ sprite mdiClockTimeNineOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeNineOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeNineOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeNineOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeNineOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1623,11 +1623,11 @@ sprite mdiClockTimeOne <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeOneImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeOne, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeOne($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeOne", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1635,11 +1635,11 @@ sprite mdiClockTimeOneOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeOneOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeOneOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeOneOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeOneOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1647,11 +1647,11 @@ sprite mdiClockTimeSeven <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeSevenImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeSeven, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeSeven($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeSeven", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1659,11 +1659,11 @@ sprite mdiClockTimeSevenOutline <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeSevenOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeSevenOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeSevenOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeSevenOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1671,11 +1671,11 @@ sprite mdiClockTimeSix <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeSixImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeSix, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeSix($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeSix", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1683,11 +1683,11 @@ sprite mdiClockTimeSixOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeSixOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeSixOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeSixOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeSixOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1695,11 +1695,11 @@ sprite mdiClockTimeTen <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeTenImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeTen, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeTen($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeTen", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1707,11 +1707,11 @@ sprite mdiClockTimeTenOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeTenOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeTenOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeTenOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeTenOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1719,11 +1719,11 @@ sprite mdiClockTimeThree <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeThreeImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeThree, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeThree($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeThree", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1731,11 +1731,11 @@ sprite mdiClockTimeThreeOutline <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeThreeOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeThreeOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeThreeOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeThreeOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1743,11 +1743,11 @@ sprite mdiClockTimeTwelve <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeTwelveImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeTwelve, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeTwelve($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeTwelve", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1755,11 +1755,11 @@ sprite mdiClockTimeTwelveOutline <svg width="48" height="48"><g transform="scale
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeTwelveOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeTwelveOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeTwelveOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeTwelveOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1767,11 +1767,11 @@ sprite mdiClockTimeTwo <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeTwoImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeTwo, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeTwo($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeTwo", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1779,11 +1779,11 @@ sprite mdiClockTimeTwoOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiClockTimeTwoOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiClockTimeTwoOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiClockTimeTwoOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiClockTimeTwoOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1791,11 +1791,11 @@ sprite mdiCookieClock <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCookieClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCookieClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCookieClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCookieClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1803,11 +1803,11 @@ sprite mdiCookieClockOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCookieClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCookieClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCookieClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCookieClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1815,11 +1815,11 @@ sprite mdiCreditCardClock <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCreditCardClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCreditCardClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCreditCardClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCreditCardClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1827,11 +1827,11 @@ sprite mdiCreditCardClockOutline <svg width="48" height="48"><g transform="scale
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCreditCardClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCreditCardClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCreditCardClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCreditCardClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1839,11 +1839,11 @@ sprite mdiDatabaseClock <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiDatabaseClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiDatabaseClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiDatabaseClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiDatabaseClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1851,11 +1851,11 @@ sprite mdiDatabaseClockOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiDatabaseClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiDatabaseClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiDatabaseClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiDatabaseClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1863,11 +1863,11 @@ sprite mdiDeleteClock <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiDeleteClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiDeleteClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiDeleteClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiDeleteClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1875,11 +1875,11 @@ sprite mdiDeleteClockOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiDeleteClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiDeleteClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiDeleteClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiDeleteClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1887,11 +1887,11 @@ sprite mdiFanClock <svg width="48" height="48"><g transform="scale(2)"><path d="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiFanClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiFanClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiFanClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiFanClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1899,11 +1899,11 @@ sprite mdiFileClock <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiFileClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiFileClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiFileClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiFileClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1911,11 +1911,11 @@ sprite mdiFileClockOutline <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiFileClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiFileClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiFileClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiFileClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1923,11 +1923,11 @@ sprite mdiFolderClock <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiFolderClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiFolderClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiFolderClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiFolderClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1935,11 +1935,11 @@ sprite mdiFolderClockOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiFolderClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiFolderClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiFolderClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiFolderClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1947,11 +1947,11 @@ sprite mdiHistory <svg width="48" height="48"><g transform="scale(2)"><path d="M
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiHistoryImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiHistory, $color, $scale)
   !endfunction
 
   !unquoted function $MdiHistory($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiHistory", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1959,11 +1959,11 @@ sprite mdiHomeClock <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiHomeClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiHomeClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiHomeClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiHomeClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1971,11 +1971,11 @@ sprite mdiHomeClockOutline <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiHomeClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiHomeClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiHomeClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiHomeClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1983,11 +1983,11 @@ sprite mdiHours12 <svg width="48" height="48"><g transform="scale(2)"><path d="M
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiHours12Img($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiHours12, $color, $scale)
   !endfunction
 
   !unquoted function $MdiHours12($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiHours12", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -1995,11 +1995,11 @@ sprite mdiHours24 <svg width="48" height="48"><g transform="scale(2)"><path d="M
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiHours24Img($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiHours24, $color, $scale)
   !endfunction
 
   !unquoted function $MdiHours24($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiHours24", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2007,11 +2007,11 @@ sprite mdiLockClock <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiLockClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiLockClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiLockClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiLockClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2019,11 +2019,11 @@ sprite mdiMapClock <svg width="48" height="48"><g transform="scale(2)"><path d="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiMapClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiMapClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiMapClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiMapClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2031,11 +2031,11 @@ sprite mdiMapClockOutline <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiMapClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiMapClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiMapClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiMapClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2043,11 +2043,11 @@ sprite mdiMessageTextClock <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiMessageTextClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiMessageTextClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiMessageTextClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiMessageTextClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2055,11 +2055,11 @@ sprite mdiMessageTextClockOutline <svg width="48" height="48"><g transform="scal
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiMessageTextClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiMessageTextClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiMessageTextClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiMessageTextClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2067,11 +2067,11 @@ sprite mdiPhoneClock <svg width="48" height="48"><g transform="scale(2)"><path d
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiPhoneClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiPhoneClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiPhoneClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiPhoneClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2079,11 +2079,11 @@ sprite mdiProgressClock <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiProgressClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiProgressClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiProgressClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiProgressClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2091,11 +2091,11 @@ sprite mdiRoutesClock <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiRoutesClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiRoutesClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiRoutesClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiRoutesClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2103,11 +2103,11 @@ sprite mdiSendClock <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiSendClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiSendClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiSendClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiSendClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2115,11 +2115,11 @@ sprite mdiSendClockOutline <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiSendClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiSendClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiSendClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiSendClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2127,11 +2127,11 @@ sprite mdiSortCalendarAscending <svg width="48" height="48"><g transform="scale(
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiSortCalendarAscendingImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiSortCalendarAscending, $color, $scale)
   !endfunction
 
   !unquoted function $MdiSortCalendarAscending($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiSortCalendarAscending", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2139,11 +2139,11 @@ sprite mdiSortCalendarDescending <svg width="48" height="48"><g transform="scale
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiSortCalendarDescendingImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiSortCalendarDescending, $color, $scale)
   !endfunction
 
   !unquoted function $MdiSortCalendarDescending($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiSortCalendarDescending", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2151,11 +2151,11 @@ sprite mdiSortClockAscending <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiSortClockAscendingImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiSortClockAscending, $color, $scale)
   !endfunction
 
   !unquoted function $MdiSortClockAscending($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiSortClockAscending", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2163,11 +2163,11 @@ sprite mdiSortClockAscendingOutline <svg width="48" height="48"><g transform="sc
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiSortClockAscendingOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiSortClockAscendingOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiSortClockAscendingOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiSortClockAscendingOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2175,11 +2175,11 @@ sprite mdiSortClockDescending <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiSortClockDescendingImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiSortClockDescending, $color, $scale)
   !endfunction
 
   !unquoted function $MdiSortClockDescending($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiSortClockDescending", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2187,11 +2187,11 @@ sprite mdiSortClockDescendingOutline <svg width="48" height="48"><g transform="s
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiSortClockDescendingOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiSortClockDescendingOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiSortClockDescendingOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiSortClockDescendingOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2199,11 +2199,11 @@ sprite mdiStoreClockOutline <svg width="48" height="48"><g transform="scale(2)">
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiStoreClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiStoreClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiStoreClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiStoreClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2211,11 +2211,11 @@ sprite mdiSunClockOutline <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiSunClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiSunClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiSunClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiSunClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2223,11 +2223,11 @@ sprite mdiTableClock <svg width="48" height="48"><g transform="scale(2)"><path d
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTableClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTableClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTableClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTableClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2235,11 +2235,11 @@ sprite mdiTimelapse <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimelapseImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimelapse, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimelapse($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimelapse", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2247,11 +2247,11 @@ sprite mdiTimelineClock <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimelineClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimelineClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimelineClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimelineClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2259,11 +2259,11 @@ sprite mdiTimelineClockOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimelineClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimelineClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimelineClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimelineClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2271,11 +2271,11 @@ sprite mdiTimer <svg width="48" height="48"><g transform="scale(2)"><path d="M19
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimer, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimer($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimer", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2283,11 +2283,11 @@ sprite mdiTimer10 <svg width="48" height="48"><g transform="scale(2)"><path d="M
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimer10Img($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimer10, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimer10($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimer10", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2295,11 +2295,11 @@ sprite mdiTimer3 <svg width="48" height="48"><g transform="scale(2)"><path d="M2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimer3Img($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimer3, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimer3($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimer3", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2307,11 +2307,11 @@ sprite mdiTimerAlert <svg width="48" height="48"><g transform="scale(2)"><path d
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerAlertImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerAlert, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerAlert($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerAlert", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2319,11 +2319,11 @@ sprite mdiTimerAlertOutline <svg width="48" height="48"><g transform="scale(2)">
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerAlertOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerAlertOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerAlertOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerAlertOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2331,11 +2331,11 @@ sprite mdiTimerCancel <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerCancelImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerCancel, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerCancel($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerCancel", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2343,11 +2343,11 @@ sprite mdiTimerCancelOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerCancelOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerCancelOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerCancelOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerCancelOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2355,11 +2355,11 @@ sprite mdiTimerCheck <svg width="48" height="48"><g transform="scale(2)"><path d
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerCheckImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerCheck, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerCheck($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerCheck", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2367,11 +2367,11 @@ sprite mdiTimerCheckOutline <svg width="48" height="48"><g transform="scale(2)">
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerCheckOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerCheckOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerCheckOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerCheckOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2379,11 +2379,11 @@ sprite mdiTimerCog <svg width="48" height="48"><g transform="scale(2)"><path d="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerCogImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerCog, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerCog($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerCog", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2391,11 +2391,11 @@ sprite mdiTimerCogOutline <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerCogOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerCogOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerCogOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerCogOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2403,11 +2403,11 @@ sprite mdiTimerEdit <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerEditImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerEdit, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerEdit($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerEdit", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2415,11 +2415,11 @@ sprite mdiTimerEditOutline <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerEditOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerEditOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerEditOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerEditOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2427,11 +2427,11 @@ sprite mdiTimerLock <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerLockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerLock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerLock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerLock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2439,11 +2439,11 @@ sprite mdiTimerLockOpen <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerLockOpenImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerLockOpen, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerLockOpen($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerLockOpen", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2451,11 +2451,11 @@ sprite mdiTimerLockOpenOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerLockOpenOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerLockOpenOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerLockOpenOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerLockOpenOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2463,11 +2463,11 @@ sprite mdiTimerLockOutline <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerLockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerLockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerLockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerLockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2475,11 +2475,11 @@ sprite mdiTimerMarker <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerMarkerImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerMarker, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerMarker($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerMarker", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2487,11 +2487,11 @@ sprite mdiTimerMarkerOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerMarkerOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerMarkerOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerMarkerOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerMarkerOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2499,11 +2499,11 @@ sprite mdiTimerMinus <svg width="48" height="48"><g transform="scale(2)"><path d
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerMinusImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerMinus, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerMinus($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerMinus", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2511,11 +2511,11 @@ sprite mdiTimerMinusOutline <svg width="48" height="48"><g transform="scale(2)">
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerMinusOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerMinusOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerMinusOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerMinusOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2523,11 +2523,11 @@ sprite mdiTimerMusic <svg width="48" height="48"><g transform="scale(2)"><path d
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerMusicImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerMusic, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerMusic($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerMusic", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2535,11 +2535,11 @@ sprite mdiTimerMusicOutline <svg width="48" height="48"><g transform="scale(2)">
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerMusicOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerMusicOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerMusicOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerMusicOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2547,11 +2547,11 @@ sprite mdiTimerOff <svg width="48" height="48"><g transform="scale(2)"><path d="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerOffImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerOff, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerOff($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerOff", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2559,11 +2559,11 @@ sprite mdiTimerOffOutline <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerOffOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerOffOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerOffOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerOffOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2571,11 +2571,11 @@ sprite mdiTimerOutline <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2583,11 +2583,11 @@ sprite mdiTimerPause <svg width="48" height="48"><g transform="scale(2)"><path d
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerPauseImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerPause, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerPause($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerPause", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2595,11 +2595,11 @@ sprite mdiTimerPauseOutline <svg width="48" height="48"><g transform="scale(2)">
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerPauseOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerPauseOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerPauseOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerPauseOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2607,11 +2607,11 @@ sprite mdiTimerPlay <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerPlayImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerPlay, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerPlay($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerPlay", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2619,11 +2619,11 @@ sprite mdiTimerPlayOutline <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerPlayOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerPlayOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerPlayOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerPlayOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2631,11 +2631,11 @@ sprite mdiTimerPlus <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerPlusImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerPlus, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerPlus($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerPlus", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2643,11 +2643,11 @@ sprite mdiTimerPlusOutline <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerPlusOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerPlusOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerPlusOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerPlusOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2655,11 +2655,11 @@ sprite mdiTimerRefresh <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerRefreshImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerRefresh, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerRefresh($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerRefresh", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2667,11 +2667,11 @@ sprite mdiTimerRefreshOutline <svg width="48" height="48"><g transform="scale(2)
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerRefreshOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerRefreshOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerRefreshOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerRefreshOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2679,11 +2679,11 @@ sprite mdiTimerRemove <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerRemoveImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerRemove, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerRemove($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerRemove", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2691,11 +2691,11 @@ sprite mdiTimerRemoveOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerRemoveOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerRemoveOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerRemoveOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerRemoveOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2703,11 +2703,11 @@ sprite mdiTimerSand <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerSandImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerSand, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerSand($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerSand", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2715,11 +2715,11 @@ sprite mdiTimerSandComplete <svg width="48" height="48"><g transform="scale(2)">
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerSandCompleteImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerSandComplete, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerSandComplete($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerSandComplete", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2727,11 +2727,11 @@ sprite mdiTimerSandEmpty <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerSandEmptyImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerSandEmpty, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerSandEmpty($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerSandEmpty", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2739,11 +2739,11 @@ sprite mdiTimerSandFull <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerSandFullImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerSandFull, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerSandFull($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerSandFull", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2751,11 +2751,11 @@ sprite mdiTimerSandPaused <svg width="48" height="48"><g transform="scale(2)"><p
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerSandPausedImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerSandPaused, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerSandPaused($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerSandPaused", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2763,11 +2763,11 @@ sprite mdiTimerSettings <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerSettingsImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerSettings, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerSettings($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerSettings", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2775,11 +2775,11 @@ sprite mdiTimerSettingsOutline <svg width="48" height="48"><g transform="scale(2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerSettingsOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerSettingsOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerSettingsOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerSettingsOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2787,11 +2787,11 @@ sprite mdiTimerStar <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerStarImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerStar, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerStar($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerStar", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2799,11 +2799,11 @@ sprite mdiTimerStarOutline <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerStarOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerStarOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerStarOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerStarOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2811,11 +2811,11 @@ sprite mdiTimerStop <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerStopImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerStop, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerStop($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerStop", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2823,11 +2823,11 @@ sprite mdiTimerStopOutline <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerStopOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerStopOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerStopOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerStopOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2835,11 +2835,11 @@ sprite mdiTimerSync <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerSyncImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerSync, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerSync($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerSync", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2847,11 +2847,11 @@ sprite mdiTimerSyncOutline <svg width="48" height="48"><g transform="scale(2)"><
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimerSyncOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimerSyncOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimerSyncOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimerSyncOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2859,11 +2859,11 @@ sprite mdiTimetable <svg width="48" height="48"><g transform="scale(2)"><path d=
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiTimetableImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiTimetable, $color, $scale)
   !endfunction
 
   !unquoted function $MdiTimetable($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiTimetable", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2871,11 +2871,11 @@ sprite mdiUpdate <svg width="48" height="48"><g transform="scale(2)"><path d="M2
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiUpdateImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiUpdate, $color, $scale)
   !endfunction
 
   !unquoted function $MdiUpdate($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiUpdate", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2883,11 +2883,11 @@ sprite mdiWebClock <svg width="48" height="48"><g transform="scale(2)"><path d="
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiWebClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiWebClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiWebClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiWebClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2895,11 +2895,11 @@ sprite mdiWrenchClock <svg width="48" height="48"><g transform="scale(2)"><path 
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiWrenchClockImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiWrenchClock, $color, $scale)
   !endfunction
 
   !unquoted function $MdiWrenchClock($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiWrenchClock", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 
@@ -2907,11 +2907,11 @@ sprite mdiWrenchClockOutline <svg width="48" height="48"><g transform="scale(2)"
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiWrenchClockOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiWrenchClockOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiWrenchClockOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiWrenchClockOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
 

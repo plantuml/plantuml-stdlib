@@ -2,10 +2,10 @@ sprite mdiFileDocumentArrowRightOutline <svg width="48" height="48"><g transform
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiFileDocumentArrowRightOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiFileDocumentArrowRightOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiFileDocumentArrowRightOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiFileDocumentArrowRightOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

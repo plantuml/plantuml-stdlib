@@ -2,10 +2,10 @@ sprite mdiDiceMultiple <svg width="48" height="48"><g transform="scale(2)"><path
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiDiceMultipleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiDiceMultiple, $color, $scale)
   !endfunction
 
   !unquoted function $MdiDiceMultiple($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiDiceMultiple", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

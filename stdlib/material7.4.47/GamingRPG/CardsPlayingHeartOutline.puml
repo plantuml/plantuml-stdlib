@@ -2,10 +2,10 @@ sprite mdiCardsPlayingHeartOutline <svg width="48" height="48"><g transform="sca
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCardsPlayingHeartOutlineImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCardsPlayingHeartOutline, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCardsPlayingHeartOutline($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCardsPlayingHeartOutline", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

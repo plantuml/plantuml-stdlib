@@ -2,10 +2,10 @@ sprite mdiLinkVariantRemove <svg width="48" height="48"><g transform="scale(2)">
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiLinkVariantRemoveImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiLinkVariantRemove, $color, $scale)
   !endfunction
 
   !unquoted function $MdiLinkVariantRemove($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiLinkVariantRemove", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

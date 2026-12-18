@@ -2,10 +2,10 @@ sprite mdiArchiveMarker <svg width="48" height="48"><g transform="scale(2)"><pat
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiArchiveMarkerImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiArchiveMarker, $color, $scale)
   !endfunction
 
   !unquoted function $MdiArchiveMarker($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiArchiveMarker", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

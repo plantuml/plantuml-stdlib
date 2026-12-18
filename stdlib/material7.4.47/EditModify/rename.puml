@@ -2,10 +2,10 @@ sprite mdiRename <svg width="48" height="48"><g transform="scale(2)"><path d="M1
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiRenameImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiRename, $color, $scale)
   !endfunction
 
   !unquoted function $MdiRename($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiRename", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

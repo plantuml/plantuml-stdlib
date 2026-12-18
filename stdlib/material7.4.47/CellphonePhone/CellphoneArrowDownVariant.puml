@@ -2,10 +2,10 @@ sprite mdiCellphoneArrowDownVariant <svg width="48" height="48"><g transform="sc
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiCellphoneArrowDownVariantImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiCellphoneArrowDownVariant, $color, $scale)
   !endfunction
 
   !unquoted function $MdiCellphoneArrowDownVariant($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiCellphoneArrowDownVariant", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

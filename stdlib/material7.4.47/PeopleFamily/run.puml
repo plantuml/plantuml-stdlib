@@ -2,10 +2,10 @@ sprite mdiRun <svg width="48" height="48"><g transform="scale(2)"><path d="M13.5
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiRunImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiRun, $color, $scale)
   !endfunction
 
   !unquoted function $MdiRun($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiRun", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif

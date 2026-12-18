@@ -2,10 +2,10 @@ sprite mdiNumeric6Circle <svg width="48" height="48"><g transform="scale(2)"><pa
 
 !if %function_exists("$MdiSprite")
   !unquoted function $MdiNumeric6CircleImg($color = $MDI_DEFAULT, $scale = "1")
-    !return $MdiSprite(mdiAccountAlert, $color, $scale)
+    !return $MdiSprite(mdiNumeric6Circle, $color, $scale)
   !endfunction
 
   !unquoted function $MdiNumeric6Circle($alias, $label=$MDI_DEFAULT, $shape=$MDI_DEFAULT, $color=$MDI_DEFAULT, $scale=1, $stereo=$MDI_DEFAULT)
-    !return $MdiSpriteElement("mdiAccountAlert", $alias, $label, $shape, $color, $scale, $stereo)
+    !return $MdiSpriteElement("mdiNumeric6Circle", $alias, $label, $shape, $color, $scale, $stereo)
   !endfunction
 !endif
