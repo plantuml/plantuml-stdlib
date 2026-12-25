@@ -1005,7 +1005,7 @@ it gives the files of the folder it points to (see its `README.md`).
 | `cloudogu` | 1.0.2 | [cloudogu/plantuml-cloudogu-sprites](https://github.com/cloudogu/plantuml-cloudogu-sprites) |
 | `DomainStory` | 0.4.0 | [johthor/DomainStory-PlantUML](https://github.com/johthor/DomainStory-PlantUML) |
 | `edgy` | 0.8.0 | [boessu/plantuml-stdlib](https://github.com/boessu/plantuml-stdlib) |
-| `eip` | 1.0.0 | [plantuml-stdlib/EIP-PlantUML](https://github.com/plantuml-stdlib/EIP-PlantUML) |
+| `eip` | 1.1.0 | [plantuml-stdlib/EIP-PlantUML](https://github.com/plantuml-stdlib/EIP-PlantUML) |
 | `elastic` | 0.0.1 | [Crashedmind/PlantUML-Elastic-icons](https://github.com/Crashedmind/PlantUML-Elastic-icons) |
 | `gcp` | link to `gcp1` | |
 | `gcp1` | 6.0.0 | [Crashedmind/PlantUML-icons-GCP](https://github.com/Crashedmind/PlantUML-icons-GCP) |
