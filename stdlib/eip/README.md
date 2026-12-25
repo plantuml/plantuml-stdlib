@@ -3,8 +3,8 @@ name: eip
 display_name: Eip
 description:
 author:
-version: 1.0.0
-release:
+version: 1.1.0
+release: https://github.com/plantuml-stdlib/EIP-PlantUML/releases/tag/v1.1.0
 license:
 source: https://github.com/plantuml-stdlib/EIP-PlantUML
 origin:
